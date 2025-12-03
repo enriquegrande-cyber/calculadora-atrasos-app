@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Atrasos CCOO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Atrasos CCOO 2025</h1>
+        <p>FSC EXTREMADURA</p>
+
+        <div class="input-group">
+            <label for="salarioBruto">Salario Bruto Mensual (€):</label>
+            <input type="number" id="salarioBruto" placeholder="Ej: 1500" min="0" required>
+        </div>
+        
+        <table id="incrementosTable">
+            <thead>
+                <tr>
+                    <th>Año</th>
+                    <th>Incremento</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025</td>
+                    <td>2.5% (Retroactivo desde 1 de Enero)</td>
+                </tr>
+                </tbody>
+        </table>
+
+        <button id="calcularBtn">Calcular Atrasos</button>
+
+        <div id="resultados">
+            <h2>Resultados del Cálculo:</h2>
+            <p id="montoAtrasos">Introduce tu salario y haz clic en "Calcular".</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
